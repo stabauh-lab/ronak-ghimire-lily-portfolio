@@ -34,3 +34,4 @@ use the editor.
 - Run uploaded HTML artwork only in a sandboxed `allow-scripts` iframe without same-origin access; this isolates executable uploads from the portfolio.
 - Keep the original HTML as a raw source import for viewing and downloads, and apply playback controls only to its embedded copy so visitors receive the unchanged original.
 - Define portfolio visual roles, fonts, and responsive styling in the global stylesheet so pages share one design system.
+- Reuse the sandboxed artwork source for unframed scenes and the code viewer, and keep social destinations in one shared module to avoid inconsistent links.

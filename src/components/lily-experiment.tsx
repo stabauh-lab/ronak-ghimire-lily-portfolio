@@ -17,6 +17,10 @@ addEventListener('message', function(e) {
 // Guard the original script before it attempts any WebGL operations.
 const runnableSource = lilySource.replace("const TAU = Math.PI * 2;", "if (!document.getElementById('gl').getContext('webgl')) { document.body.innerHTML = '<p style=\"color:#eee;font:16px monospace;padding:30px\">This artwork needs WebGL. Try enabling hardware acceleration.</p>'; throw new Error('WebGL unavailable'); }\nconst TAU = Math.PI * 2;").replace('</body>', `${bridge}</body>`);
 
+export function LilyBackdrop() {
+  return <iframe className="lily-backdrop" title="Animated lilies" srcDoc={runnableSource} sandbox="allow-scripts" />;
+}
+
 export function LilyExperiment({ compact = false }: { compact?: boolean }) {
   const [view, setView] = useState<'live' | 'code'>('live');
   const [paused, setPaused] = useState(false);

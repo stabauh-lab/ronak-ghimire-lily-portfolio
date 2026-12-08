@@ -227,4 +227,32 @@
   .about-layout { grid-template-columns: 1fr; gap: 25px; }.about-story h2 { font-size: 29px; }.about-story p { font-size: 14px; }.identity-list > div { grid-template-columns: 20px 130px 1fr; gap: 8px; }.identity-list span:last-child { font-size: 11px; }
 }
 @media (max-width: 350px) { .hero-content h1 { font-size: 84px; }.site-header nav { gap: 12px; }.page-heading h1 { font-size: 40px; }.view-tabs button { padding: 5px; }.tool-actions button { width: 23px; } }
+.lily-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: var(--canvas); }
+.opening-scene { position: relative; min-height: calc(100svh - 96px); background: var(--canvas); display: grid; align-items: center; padding: 70px 6%; overflow: hidden; }
+.opening-scene > .lily-backdrop { left: 37%; width: 63%; }
+.opening-content { position: relative; z-index: 1; max-width: 650px; pointer-events: none; }
+.opening-content button { pointer-events: auto; }
+.opening-content h1 { font: 96px/1 var(--font-display); margin: 28px 0; }
+.opening-content h1 span { color: var(--primary); }
+.opening-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.opening-heart { width: 42px; height: 42px; color: var(--primary); margin-top: 28px; }
+.love-line { font: italic 30px/1.4 Georgia, serif; margin-bottom: 30px; }
+.home-lilies { position: relative; height: 720px; background: var(--canvas); }
+.lily-note { position: absolute; top: 45px; left: 6%; pointer-events: none; }
+.lily-source-link { position: absolute; right: 6%; bottom: 25px; font-size: 12px; }
+.hero-socials { display: flex; gap: 12px; flex-wrap: wrap; }
+.footer-socials { display: flex; gap: 6px; }
+@media (max-width: 760px) {
+  .opening-scene { min-height: calc(100svh - 76px); padding: 35px 6%; align-items: end; }
+  .opening-scene > .lily-backdrop { left: 0; width: 100%; height: 76%; }
+  .opening-content { padding-top: 230px; }
+  .opening-content::before { content: ''; position: absolute; inset: 180px -25px -36px; background: linear-gradient(0deg, var(--canvas) 65%, transparent); z-index: -1; }
+  .opening-content .eyebrow { font-size: 8px; }
+  .opening-content h1 { font-size: 57px; margin: 18px 0; }
+  .opening-actions { gap: 8px; }.opening-actions button { padding: 0 15px; font-size: 12px; }
+  .opening-heart { width: 28px; height: 28px; margin-top: 16px; }.love-line { font-size: 24px; margin-bottom: 20px; }
+  .home-lilies { height: 620px; }.lily-note { font-size: 22px; top: 25px; }
+  .hero-socials { gap: 0; }.hero-socials .hero-cta { margin-top: 20px; }.hero-socials > a:nth-child(2) { padding-left: 14px; padding-right: 0; font-size: 12px; }
+  .site-footer { flex-wrap: wrap; }.footer-note { max-width: none; width: 100%; }.footer-socials { margin-left: auto; }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
