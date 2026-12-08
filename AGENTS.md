@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep shared portfolio navigation and footer in the root route so every content page has the same shell.
+- Run uploaded HTML artwork only in a sandboxed `allow-scripts` iframe without same-origin access; this isolates executable uploads from the portfolio.
+- Keep the original HTML as a raw source import for viewing and downloads, and apply playback controls only to its embedded copy so visitors receive the unchanged original.
+- Define portfolio visual roles, fonts, and responsive styling in the global stylesheet so pages share one design system.
