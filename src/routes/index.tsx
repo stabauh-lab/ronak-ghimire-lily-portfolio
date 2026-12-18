@@ -6,6 +6,7 @@ import { LilyBackdrop } from '@/components/lily-experiment';
 import { socialLinks } from '@/lib/social-links';
 import { portfolioHead } from '@/lib/portfolio-meta';
 import portrait from '@/assets/ronak-portrait.jpeg.asset.json';
+import { BestFriends } from '@/components/best-friends';
 
 export const Route = createFileRoute('/')({
   component: Index,
@@ -32,7 +33,7 @@ function Index() {
   </main>;
   return <main>
     <section className="portrait-hero">
-      <img className="hero-portrait" src={portrait.url} alt="Black-and-white portrait of Ronak Ghimire" fetchPriority="high" />
+      <img className="hero-portrait" src={portrait.url} alt="Black-and-white portrait of Ronak Ghimire" width={1024} height={1024} fetchPriority="high" />
       <div className="hero-shade" />
       <div className="hero-content">
         <div className="eyebrow"><span className="live-dot" /> INDEPENDENT DEVELOPER & CREATOR</div>
@@ -49,6 +50,7 @@ function Index() {
       <span className="lily-note handwritten">some flowers for you.</span>
       <Button asChild variant="ghost" className="lily-source-link"><Link to="/playground"><Code2 /> View the code <ArrowUpRight /></Link></Button>
     </section>
+    <BestFriends />
     <section className="about-strip"><Asterisk className="about-asterisk" /><div><span className="eyebrow">NOT A COMPANY. NOT A BRAND.</span><h2>Just a guy with a camera,<br />a keyboard, and too many ideas.</h2><Button asChild variant="link"><Link to="/about">A little more about me <ArrowUpRight /></Link></Button></div></section>
   </main>;
 }

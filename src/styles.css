@@ -207,14 +207,14 @@
   .site-header { height: 76px; padding: 0 6%; }
   .wordmark { font-size: 32px; }.wordmark svg { display: none; }
   .site-header nav { gap: 21px; font-size: 12px; }.site-header nav svg { display: none; }
-  .portrait-hero { min-height: 650px; height: calc(100svh - 122px); max-height: 820px; }
-  .hero-portrait { object-fit: cover; object-position: 62% 20%; opacity: .65; }
-  .hero-shade { background: linear-gradient(0deg, var(--background) 2%, var(--overlay) 20%, var(--clear) 85%), linear-gradient(90deg, var(--overlay), var(--clear)); }
-  .hero-content { padding: 46px 6% 85px; }.hero-content .eyebrow { font-size: 8px; }
-  .hero-content h1 { font-size: 98px; margin-top: 48px; line-height: .91; }
+  .portrait-hero { min-height: 0; height: auto; max-height: none; padding-bottom: 70px; }
+  .hero-portrait { position: relative; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; object-position: center; opacity: 1; mask-image: none; }
+  .hero-shade { display: none; }
+  .hero-content { padding: 30px 6% 25px; }.hero-content .eyebrow { font-size: 8px; }
+  .hero-content h1 { font-size: 98px; margin-top: 28px; line-height: .91; }
   .hero-description { margin-top: 30px; }.handwritten { font-size: 22px; }
   .hero-description p { font-size: 14px; margin-top: 20px; }.hero-cta { margin-top: 28px; }
-  .portrait-caption { font-size: 7px; right: 3%; top: 28%; }
+  .portrait-caption { display: none; }
   .hero-bottom { font-size: 7px; }.ticker { height: 48px; }.ticker > span { font-size: 20px; gap: 24px; }
   .work-section { padding: 54px 6% 45px; }.section-heading { display: block; margin-bottom: 27px; }.section-heading h2 { font-size: 32px; }.section-index { display: block; margin-top: 22px; }
   .project-heading { gap: 8px; }.project-heading > div { gap: 11px; }.project-heading h3 { font-size: 18px; }.project-category { display: none; }.project-heading > a { padding: 0; font-size: 11px; }
@@ -227,6 +227,12 @@
   .about-layout { grid-template-columns: 1fr; gap: 25px; }.about-story h2 { font-size: 29px; }.about-story p { font-size: 14px; }.identity-list > div { grid-template-columns: 20px 130px 1fr; gap: 8px; }.identity-list span:last-child { font-size: 11px; }
 }
 @media (max-width: 350px) { .hero-content h1 { font-size: 84px; }.site-header nav { gap: 12px; }.page-heading h1 { font-size: 40px; }.view-tabs button { padding: 5px; }.tool-actions button { width: 23px; } }
+.best-friends { padding: 55px 6%; border-top: 1px solid var(--border); }
+.best-friends h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 500; margin: 15px 0 26px; }
+.best-friends h2 span { color: var(--primary); }
+.best-friends ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.best-friends li { border: 1px solid var(--border); border-radius: 4px; padding: 12px 20px; font-size: 16px; }
+.about-page > .best-friends { padding-left: 0; padding-right: 0; margin-top: 50px; padding-bottom: 0; }
 .lily-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: var(--canvas); }
 .opening-scene { position: relative; min-height: calc(100svh - 96px); background: var(--canvas); display: grid; align-items: center; padding: 70px 6%; overflow: hidden; }
 .opening-scene > .lily-backdrop { left: 37%; width: 63%; }

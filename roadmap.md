@@ -6,3 +6,5 @@
 - [x] Embed lilies as homepage art without product framing.
 - [x] Add YouTube and Instagram profiles.
 - [x] Add and verify the playful opening question and romantic answer.
+- [x] Show Sanish, Chatra, Tarjan, Jeewan, and Pushkar as best friends on Home and About.
+- [x] Make the uploaded portrait clearly visible on phones and verify image loading.
