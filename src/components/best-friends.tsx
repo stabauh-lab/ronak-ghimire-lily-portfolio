@@ -3,7 +3,13 @@ export function BestFriends() {
     <span className="eyebrow">MY PEOPLE</span>
     <h2 id="best-friends-title">My best friends<span>.</span></h2>
     <ul aria-label="My best friends">
-      {['Sanish', 'Chatra', 'Tarjan', 'Jeewan', 'Pushkar'].map((name) => <li key={name}>{name}</li>)}
+      {[
+        { name: 'Sanish', description: '' },
+        { name: 'Chatra', description: 'Don' },
+        { name: 'Tarjan', description: 'The best. No one can defeat him — arm-wrestling king.' },
+        { name: 'Jeewan', description: 'Hero and Chad, but lovely.' },
+        { name: 'Pushkar', description: 'Gym boy' },
+      ].map(({ name, description }) => <li key={name} style={{ maxWidth: '280px' }}><span>{name}</span>{description && <p className="mt-2 text-sm text-muted-foreground">{description}</p>}</li>)}
     </ul>
   </section>;
 }
